@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Okrąg jednostkowy — sin i cos</title>
+  <link rel="stylesheet" href="assets/style.css" />
+
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(','\\)'], ['$', '$']] },
+      options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <div class="brand">
+      <div class="brand-badge"></div>
+      <div>
+        <div>Trygonometria</div>
+        <div class="small">Okrąg jednostkowy</div>
+      </div>
+    </div>
+
+    <nav class="navlinks">
+      <a href="index.html">Start</a>
+      <a href="okrag.html">Okrąg jednostkowy</a>
+      <a href="wykresy.html">Wykresy</a>
+      <a href="tozsamosci.html">Tożsamości</a>
+      <a href="zastosowania.html">Zastosowania</a>
+    </nav>
+
+    <div class="actions">
+      <button id="themeToggle" type="button">Tryb</button>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding: 18px 0;">
+  <section class="card">
+    <h1>Okrąg jednostkowy</h1>
+    <p class="kicker">
+      Okrąg jednostkowy to okrąg o promieniu 1 i środku w punkcie \\(O(0,0)\\).
+      Dla kąta \\(\\alpha\\) (od osi \\(Ox\\) przeciwnie do ruchu wskazówek zegara) punkt na okręgu ma współrzędne:
+    </p>
+
+    <div class="math-block">
+      \\[
+        P(\\cos\\alpha,\\ \\sin\\alpha).
+      \\]
+    </div>
+
+    <div class="columns" style="margin-top:14px">
+      <div>
+        <h2>Dlaczego to działa?</h2>
+        <p>
+          W trójkącie prostokątnym wpisanym w okrąg jednostkowy przeciwprostokątna ma długość 1,
+          więc definicje upraszczają się do współrzędnych:
+        </p>
+        <div class="math-block">
+          \\[
+            \\cos\\alpha = x,\\quad \\sin\\alpha = y,\\quad \\tan\\alpha = \\frac{y}{x}\\ (x\\neq 0).
+          \\]
+        </div>
+
+        <h2>Najważniejsze wartości</h2>
+        <div class="math-block">
+          \\[
+          \\begin{array}{c|c|c|c}
+          \\alpha & \\sin\\alpha & \\cos\\alpha & \\tan\\alpha\\\\ \\hline
+          0^\\circ & 0 & 1 & 0\\\\
+          30^\\circ & \\frac12 & \\frac{\\sqrt3}{2} & \\frac{1}{\\sqrt3}\\\\
+          45^\\circ & \\frac{\\sqrt2}{2} & \\frac{\\sqrt2}{2} & 1\\\\
+          60^\\circ & \\frac{\\sqrt3}{2} & \\frac12 & \\sqrt3\\\\
+          90^\\circ & 1 & 0 & \\text{brak}
+          \\end{array}
+          \\]
+        </div>
+      </div>
+
+      <div class="note">
+        <b>Tip:</b> Na okręgu jednostkowym łatwo widać znaki funkcji w ćwiartkach:
+        <ul>
+          <li>I: \\(\\sin>0,\\ \\cos>0\\)</li>
+          <li>II: \\(\\sin>0,\\ \\cos<0\\)</li>
+          <li>III: \\(\\sin<0,\\ \\cos<0\\)</li>
+          <li>IV: \\(\\sin<0,\\ \\cos>0\\)</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr/>
+
+    <h2>Aplet GeoGebra: okrąg jednostkowy (interaktywnie)</h2>
+    <p class="kicker">
+      Przesuwaj punkt/kąt i obserwuj jak zmieniają się \\(\\sin\\alpha\\) i \\(\\cos\\alpha\\).
+    </p>
+
+    <div class="figure">
+      <iframe
+        title="GeoGebra - Unit Circle"
+        src="https://www.geogebra.org/material/iframe/id/mzqhe3hg/width/1200/height/650/border/888888/sfsb/true/smb/true/stb/true/stbh/true/ai/true/asb/true/sri/true/rc/true/ld/true/sdz/true/ctl/true"
+        allowfullscreen
+      ></iframe>
+      <div class="cap">
+        Jeśli iframe się nie ładuje w Twojej sieci/szkole: otwórz materiał w GeoGebrze i podmień link w src.
+      </div>
+    </div>
+
+    <hr/>
+
+    <h2>Zadanie</h2>
+    <p>Wyznacz \\(\\sin 150^\\circ\\) i \\(\\cos 150^\\circ\\) korzystając z okręgu jednostkowego.</p>
+    <details>
+      <summary><b>Pokaż rozwiązanie</b></summary>
+      <div class="math-block" style="margin-top:10px">
+        \\[
+          150^\\circ = 180^\\circ - 30^\\circ.
+        \\]
+        \\[
+          \\sin(180^\\circ-\\theta)=\\sin\\theta,\\quad \\cos(180^\\circ-\\theta)=-\\cos\\theta.
+        \\]
+        \\[
+          \\sin150^\\circ=\\sin30^\\circ=\\frac12,\\quad \\cos150^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}.
+        \\]
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="small">© Projekt edukacyjny — Okrąg jednostkowy</div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zastosowania trygonometrii</title>
+  <link rel="stylesheet" href="assets/style.css" />
+
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(','\\)'], ['$', '$']] },
+      options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <div class="brand">
+      <div class="brand-badge"></div>
+      <div>
+        <div>Trygonometria</div>
+        <div class="small">Zastosowania</div>
+      </div>
+    </div>
+
+    <nav class="navlinks">
+      <a href="index.html">Start</a>
+      <a href="okrag.html">Okrąg jednostkowy</a>
+      <a href="wykresy.html">Wykresy</a>
+      <a href="tozsamosci.html">Tożsamości</a>
+      <a href="zastosowania.html">Zastosowania</a>
+    </nav>
+
+    <div class="actions">
+      <button id="themeToggle" type="button">Tryb</button>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding: 18px 0;">
+  <section class="card">
+    <h1>Zastosowania trygonometrii</h1>
+    <p class="kicker">
+      Trygonometria opisuje relacje w trójkątach, ale też fale, drgania i ruch po okręgu.
+    </p>
+
+    <div class="columns">
+      <div>
+        <h2>1) Pomiar wysokości obiektu</h2>
+        <p>
+          Stoisz w odległości \\(d\\) od wieży. Kąt wzniesienia to \\(\\alpha\\).
+          Wysokość \\(h\\) (bez uwzględnienia wysokości oczu) wynosi:
+        </p>
+        <div class="math-block">
+          \\[
+            h = d \\cdot \\tan\\alpha
+          \\]
+        </div>
+
+        <h3>Przykład</h3>
+        <p>Jeśli \\(d=30\\) m i \\(\\alpha=40^\\circ\\), to:</p>
+        <div class="math-block">
+          \\[
+            h = 30\\tan40^\\circ \\approx 30\\cdot 0.839 \\approx 25.2\\ \\text{m}
+          \\]
+        </div>
+      </div>
+
+      <div>
+        <h2>2) Fale i sygnały</h2>
+        <p>
+          Sygnał sinusoidalny:
+        </p>
+        <div class="math-block">
+          \\[
+            y(t)=A\\sin(\\omega t+\\varphi)
+          \\]
+        </div>
+        <ul>
+          <li>\\(A\\) — amplituda</li>
+          <li>\\(\\omega\\) — częstość kołowa</li>
+          <li>\\(\\varphi\\) — faza początkowa</li>
+        </ul>
+
+        <div class="note">
+          W fizyce i elektronice sinus/cosinus modelują drgania, dźwięk, prąd zmienny.
+        </div>
+      </div>
+    </div>
+
+    <hr/>
+
+    <h2>Zadanie praktyczne</h2>
+    <p>
+      Drabina o długości 5 m opiera się o ścianę. Z podłożem tworzy kąt \\(65^\\circ\\).
+      Na jakiej wysokości sięga drabina?
+    </p>
+    <details>
+      <summary><b>Pokaż rozwiązanie</b></summary>
+      <div class="math-block" style="margin-top:10px">
+        \\[
+          h = 5\\sin65^\\circ \\approx 5\\cdot 0.906 \\approx 4.53\\ \\text{m}
+        \\]
+      </div>
+    </details>
+
+    <hr/>
+
+    <h2>Co dalej?</h2>
+    <ul>
+      <li>Równania trygonometryczne: \\(\\sin x = a\\), \\(\\cos x = a\\) (rozwiązania na \\([0,2\\pi)\\)).</li>
+      <li>Funkcje odwrotne: \\(\\arcsin\\), \\(\\arccos\\), \\(\\arctan\\).</li>
+      <li>Trygonometria w geometrii analitycznej i wektorach.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="small">© Projekt edukacyjny — Zastosowania trygonometrii</div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
